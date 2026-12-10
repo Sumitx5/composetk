@@ -1,8 +1,8 @@
 from .core import App, Modifier, State
 from .layouts import Column, Row, Spacer
-from .widgets import Button, Text, TextField
+from .widgets import Button, Card, Text, TextField
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "App",
@@ -13,6 +13,7 @@ __all__ = [
     "Spacer",
     "Text",
     "Button",
+    "Card",
     "TextField",
     "__version__",
 ]

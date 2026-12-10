@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "composetk"
-version = "0.1.0"
+version = "0.1.1"
 description = "A Jetpack Compose-inspired declarative UI library for Python Tkinter."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -24,9 +24,9 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/yourusername/composetk"
-Repository = "https://github.com/yourusername/composetk"
-Issues = "https://github.com/yourusername/composetk/issues"
+Homepage = "https://github.com/Sumitx5/composetk"
+Repository = "https://github.com/Sumitx5/composetk"
+Issues = "https://github.com/Sumitx5/composetk/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/composetk"]

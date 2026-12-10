@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "composetk"
+version = "0.1.0"
+description = "A Jetpack Compose-inspired declarative UI library for Python Tkinter."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Sumit Singh", email = "summitx1singh@gmail.com" }
+]
+keywords = ["tkinter", "gui", "declarative-ui", "jetpack-compose", "python-gui"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: User Interfaces",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/yourusername/composetk"
+Repository = "https://github.com/yourusername/composetk"
+Issues = "https://github.com/yourusername/composetk/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/composetk"]

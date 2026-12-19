@@ -5,7 +5,7 @@ A **Jetpack Compose-inspired** declarative UI library for Python Tkinter. Write 
 ## Installation
 
 > [!NOTE]
-> Will be released soon
+> Beta Released
 
 > [!WARNING]
 > If you get a `ModuleNotFoundError: No module named 'tkinter'` error after importing `composetk`, your Python environment was installed without Tcl/Tk support. Install it using your system package manager:
